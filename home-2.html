@@ -53,9 +53,9 @@
           aria-label="Toggle RTL">
           <span>RTL</span>
         </button>
-        <a href="login.html" class="btn btn-outline-custom btn-custom d-none d-sm-inline-block py-2 px-3">Login</a>
+        <a href="login.html" class="btn btn-primary-custom btn-custom d-none d-sm-inline-block py-2 px-3">Login</a>
         <a href="dashboard-user-profile.html"
-          class="btn btn-primary-custom btn-custom d-none d-sm-inline-block py-2 px-3">Dashboard</a>
+          class="btn btn-outline-custom btn-custom d-none d-sm-inline-block py-2 px-3">Dashboard</a>
 
         <button class="navbar-toggler border-0" type="button" data-bs-toggle="offcanvas"
           data-bs-target="#offcanvasNavbar" aria-controls="offcanvasNavbar" aria-label="Toggle navigation">
@@ -80,57 +80,57 @@
             <li class="nav-item"><a class="nav-link nav-link-custom" href="contact.html">Contact</a></li>
           </ul>
           <div class="d-sm-none d-flex flex-column gap-2 mt-3">
-            <a href="login.html" class="btn btn-outline-custom w-100 py-2">Login</a>
-            <a href="dashboard-user-profile.html" class="btn btn-primary-custom w-100 py-2">Dashboard</a>
+            <a href="login.html" class="btn btn-primary-custom w-100 py-2">Login</a>
+            <a href="dashboard-user-profile.html" class="btn btn-outline-custom w-100 py-2">Dashboard</a>
           </div>
         </div>
       </div>
     </div>
-  </nav>
-
-  <!-- Hero Section (Home 2 - Split Layout) -->
-  <section class="pt-5 pb-4 mt-5 bg-offset hero-home2-split">
-    <div class="container">
+  </nav>  <!-- Hero Section (Home 2 - Split Layout) -->
+  <section class="position-relative overflow-hidden hero-home2-split text-white"
+    style="background-image: url('assets/images/home2heroback.jfif'); background-size: cover; background-position: center; background-repeat: no-repeat; padding-top: 5.5rem !important; padding-bottom: 3.5rem !important; margin-top: 0 !important;">
+    <div class="hero-overlay"></div>
+    <div class="container hero-content">
       <div class="row align-items-center g-5">
         <div class="col-lg-6">
-          <span class="text-uppercase tracking-wider font-weight-bold text-secondary-custom mb-3 d-block"
+          <span class="text-uppercase tracking-wider font-weight-bold text-secondary-custom mb-1 d-block"
             style="color: var(--secondary-color); letter-spacing: 2px;">GLOBAL REAL ESTATE ADVISORY</span>
-          <h1 class="mb-4 text-start">
-            <span class="d-block">Secure Deal</span>
-            <span class="d-block">Prime Asset</span>
+          <h1 class="mb-2 text-start text-white">
+            <span class="d-block">Streamline Your</span>
+            <span class="d-block">Commercial Deal Flow</span>
           </h1>
-          <p class="lead text-muted mb-4">
-            Secure deal flow tracking for institutional investors.
+          <p class="lead text-light mb-3">
+            Access secure due diligence rooms, premium off-market listings, and institutional market intelligence.
           </p>
-          <div class="row g-4 mb-5">
+          <div class="row g-4 mb-3">
             <div class="col-6">
               <div class="border-start border-2 ps-3" style="border-color: var(--secondary-color) !important;">
                 <h4 class="mb-0" style="color: var(--secondary-color); font-size: 2.2rem; font-weight: 530;">$4.2B+</h4>
-                <small class="text-muted text-uppercase"
-                  style="font-size: 0.8rem; letter-spacing: 1px;">Transactions</small>
+                <small class="text-white-50 text-uppercase"
+                   style="font-size: 0.8rem; letter-spacing: 1px;">Transactions</small>
               </div>
             </div>
             <div class="col-6">
               <div class="border-start border-2 ps-3" style="border-color: var(--secondary-color) !important;">
                 <h4 class="mb-0" style="color: var(--secondary-color); font-size: 2.2rem; font-weight: 530;">150+</h4>
-                <small class="text-muted text-uppercase" style="font-size: 0.8rem; letter-spacing: 1px;">Clients</small>
+                <small class="text-white-50 text-uppercase" style="font-size: 0.8rem; letter-spacing: 1px;">Clients</small>
               </div>
             </div>
           </div>
           <div class="d-flex flex-column flex-sm-row gap-3">
             <a href="contact.html#booking" class="btn btn-custom btn-primary-custom w-100 w-sm-auto">Consult Expert</a>
-            <a href="services.html" class="btn btn-custom btn-outline-custom w-100 w-sm-auto">Services</a>
+            <a href="services.html" class="btn btn-custom btn-outline-custom w-100 w-sm-auto" style="color: #ffffff; border-color: #ffffff;">Services</a>
           </div>
         </div>
         <div class="col-lg-6">
           <div class="position-relative">
-            <img src="assets/images/skyscraper_commercial.png" alt="Commercial Skyscraper"
-              class="img-fluid rounded-3 shadow-lg" style="border-radius: var(--border-radius-card) !important;">
+            <img src="assets/images/home2.webp" alt="Commercial Skyscraper" class="img-fluid rounded-3 shadow-lg"
+              style="border-radius: var(--border-radius-card) !important; border: 1px solid rgba(255, 255, 255, 0.15); max-height: 380px; object-fit: cover; width: 100%;">
           </div>
         </div>
       </div>
     </div>
-  </section>
+  </section>on>
 
   <!-- Advanced Search & Advisory Filters Section -->
   <section class="py-5">
@@ -169,7 +169,8 @@
             </select>
           </div>
           <div class="col-12 col-md-6 col-lg-3">
-            <button type="submit" class="btn btn-secondary-custom btn-custom w-100 py-2 match-portfolio-btn">Match Portfolio</button>
+            <button type="submit" class="btn btn-secondary-custom btn-custom w-100 py-2 match-portfolio-btn">Match
+              Portfolio</button>
           </div>
         </form>
       </div>
@@ -185,7 +186,7 @@
       </div>
 
       <div class="row g-4">
-        <div class="col-md-6">
+        <div class="col-md-4">
           <div class="card-custom">
             <div class="card-custom-img-wrapper">
               <img src="assets/images/case_logistics.png" alt="Case Logistics" class="card-custom-img">
@@ -193,10 +194,13 @@
             <div class="card-custom-body">
               <span class="badge bg-secondary mb-2"
                 style="background-color: var(--secondary-color) !important;">LOGISTICS</span>
-              <h3 class="mb-2">North Sea logistics portfolio</h3>
+              <h3 class="mb-2">North Sea Logistics Portfolio</h3>
               <p class="text-muted mb-3"><i class="fa-solid fa-location-dot me-2"></i>Antwerp, Belgium</p>
-              <p class="text-start">Advised on a cross-border acquisition of 3 premium logistics parks. Full
-                underwriting and diligence handled within 28 days.</p>
+              <div class="d-flex justify-content-between w-100 mb-3 border-bottom pb-2 small">
+                <span>Value: <strong>$85M</strong></span>
+                <span>Cap Rate: <strong>5.8%</strong></span>
+              </div>
+              <p class="text-start small">Advised on a cross-border acquisition of 3 premium logistics parks. Full underwriting and diligence handled within 28 days.</p>
               <div class="card-custom-cta">
                 <a href="service-details.html" class="btn btn-outline-custom btn-custom w-100">Review Financial Case</a>
               </div>
@@ -204,7 +208,7 @@
           </div>
         </div>
 
-        <div class="col-md-6">
+        <div class="col-md-4">
           <div class="card-custom">
             <div class="card-custom-img-wrapper">
               <img src="assets/images/case_office.png" alt="Case Office" class="card-custom-img">
@@ -214,8 +218,33 @@
                 style="background-color: var(--secondary-color) !important;">OFFICE</span>
               <h3 class="mb-2">Premium Tech Campus Acquisition</h3>
               <p class="text-muted mb-3"><i class="fa-solid fa-location-dot me-2"></i>Dublin, Ireland</p>
-              <p class="text-start">Represented a leading European institutional fund in securing a greenfield office
-                complex leased to a tier-1 tech firm.</p>
+              <div class="d-flex justify-content-between w-100 mb-3 border-bottom pb-2 small">
+                <span>Value: <strong>$142M</strong></span>
+                <span>Cap Rate: <strong>4.6%</strong></span>
+              </div>
+              <p class="text-start small">Represented a leading European institutional fund in securing a greenfield office complex leased to a tier-1 tech firm.</p>
+              <div class="card-custom-cta">
+                <a href="service-details.html" class="btn btn-outline-custom btn-custom w-100">Review Financial Case</a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-4">
+          <div class="card-custom">
+            <div class="card-custom-img-wrapper">
+              <img src="assets/images/retail_district.png" alt="Case Retail" class="card-custom-img">
+            </div>
+            <div class="card-custom-body">
+              <span class="badge bg-secondary mb-2"
+                style="background-color: var(--secondary-color) !important;">RETAIL</span>
+              <h3 class="mb-2">West End Prime Retail Block</h3>
+              <p class="text-muted mb-3"><i class="fa-solid fa-location-dot me-2"></i>London, United Kingdom</p>
+              <div class="d-flex justify-content-between w-100 mb-3 border-bottom pb-2 small">
+                <span>Value: <strong>$65M</strong></span>
+                <span>Cap Rate: <strong>6.2%</strong></span>
+              </div>
+              <p class="text-start small">Advised a family office on high footfall retail redevelopment. Unlocked significant value via strategic tenant remixing.</p>
               <div class="card-custom-cta">
                 <a href="service-details.html" class="btn btn-outline-custom btn-custom w-100">Review Financial Case</a>
               </div>
@@ -238,19 +267,22 @@
       </p>
       <div class="d-flex flex-wrap justify-content-center gap-3">
         <a href="register.html" class="btn btn-custom btn-secondary-custom">Register as Investor</a>
-        <a href="contact.html" class="btn btn-custom" style="background:transparent; color:#ffffff; border:2px solid #ffffff; border-radius:var(--border-radius-card); letter-spacing:1px; text-transform:uppercase; font-size:1.05rem; font-weight:510;"
+        <a href="contact.html" class="btn btn-custom"
+          style="background:transparent; color:#ffffff; border:2px solid #ffffff; border-radius:var(--border-radius-card); letter-spacing:1px; text-transform:uppercase; font-size:1.05rem; font-weight:510;"
           onmouseover="this.style.backgroundColor='#cda250';this.style.borderColor='#cda250';this.style.color='#ffffff';"
-          onmouseout="this.style.backgroundColor='transparent';this.style.borderColor='#ffffff';this.style.color='#ffffff';">Contact Compliance</a>
+          onmouseout="this.style.backgroundColor='transparent';this.style.borderColor='#ffffff';this.style.color='#ffffff';">Contact
+          Compliance</a>
       </div>
     </div>
   </section>
 
-  <!-- Global Reach Map & Stats Section -->
+  <!-- Available Locations Section -->
   <section class="py-5">
     <div class="container">
       <div class="text-center mb-5">
-        <h2>Global Transaction Footprint</h2>
-        <p class="text-muted">Strategic commercial advisory presence across key global logistics and finance centers.</p>
+        <h2>Available Locations &amp; Transaction Footprint</h2>
+        <p class="text-muted">Strategic commercial advisory presence with active listings across key global logistics and finance centers.
+        </p>
       </div>
       <div class="row g-4 text-center">
         <div class="col-md-4">
@@ -259,9 +291,12 @@
               <img src="assets/images/region_europe.png" alt="Europe & UK" class="card-custom-img">
             </div>
             <div class="card-custom-body">
-              <h3 class="h4 mb-2">Europe & UK</h3>
+              <h3 class="h4 mb-2">Europe &amp; UK</h3>
               <p class="text-muted mb-2">Active Deal Flow: <strong>$1.8B</strong></p>
-              <p class="small text-muted mb-0">Focus areas: Frankfurt logistics hubs, London Grade-A offices, and Dublin technology corridors.</p>
+              <p class="small text-muted mb-3">Focus areas: Frankfurt logistics hubs, London Grade-A offices, and Dublin technology corridors.</p>
+              <div class="mt-auto">
+                <span class="badge py-2 px-3 small font-weight-bold" style="background-color: var(--secondary-color) !important; color: white;">35 Listings Available</span>
+              </div>
             </div>
           </div>
         </div>
@@ -273,7 +308,10 @@
             <div class="card-custom-body">
               <h3 class="h4 mb-2">North America</h3>
               <p class="text-muted mb-2">Active Deal Flow: <strong>$1.5B</strong></p>
-              <p class="small text-muted mb-0">Focus areas: New Jersey warehousing portfolios, Manhattan office towers, and Texas retail properties.</p>
+              <p class="small text-muted mb-3">Focus areas: New Jersey warehousing portfolios, Manhattan office towers, and Texas retail properties.</p>
+              <div class="mt-auto">
+                <span class="badge py-2 px-3 small font-weight-bold" style="background-color: var(--secondary-color) !important; color: white;">28 Listings Available</span>
+              </div>
             </div>
           </div>
         </div>
@@ -285,7 +323,10 @@
             <div class="card-custom-body">
               <h3 class="h4 mb-2">Asia Pacific</h3>
               <p class="text-muted mb-2">Active Deal Flow: <strong>$900M</strong></p>
-              <p class="small text-muted mb-0">Focus areas: Singapore high-tech business parks, Sydney cold storage facilities, and Tokyo logistics ports.</p>
+              <p class="small text-muted mb-3">Focus areas: Singapore high-tech business parks, Sydney cold storage facilities, and Tokyo logistics ports.</p>
+              <div class="mt-auto">
+                <span class="badge py-2 px-3 small font-weight-bold" style="background-color: var(--secondary-color) !important; color: white;">18 Listings Available</span>
+              </div>
             </div>
           </div>
         </div>
@@ -298,25 +339,35 @@
     <div class="container">
       <div class="text-center mb-5">
         <h2>Mandate Execution Timeline</h2>
-        <p class="text-muted">How our advisory team drives institutional value from mandate kickoff to closed transaction.</p>
+        <p class="text-muted">How our advisory team drives institutional value from mandate kickoff to closed
+          transaction.</p>
       </div>
       <div class="row justify-content-center">
         <div class="col-lg-8">
           <div class="position-relative ps-4 border-start border-2 border-primary-custom" style="margin-left: 20px;">
             <div class="mb-4 position-relative">
-              <div class="position-absolute bg-primary text-white rounded-circle d-flex align-items-center justify-content-center" style="width: 32px; height: 32px; left: -37px; top: 0px;">1</div>
+              <div
+                class="position-absolute bg-primary text-white rounded-circle d-flex align-items-center justify-content-center"
+                style="width: 32px; height: 32px; left: -37px; top: 0px;">1</div>
               <h3 class="h5 mb-2">Strategic Structuring & Sourcing</h3>
-              <p class="text-muted small">We analyze your portfolio criteria, compile private market opportunities, and structure acquisition options.</p>
+              <p class="text-muted small">We analyze your portfolio criteria, compile private market opportunities, and
+                structure acquisition options.</p>
             </div>
             <div class="mb-4 position-relative">
-              <div class="position-absolute bg-primary text-white rounded-circle d-flex align-items-center justify-content-center" style="width: 32px; height: 32px; left: -37px; top: 0px;">2</div>
+              <div
+                class="position-absolute bg-primary text-white rounded-circle d-flex align-items-center justify-content-center"
+                style="width: 32px; height: 32px; left: -37px; top: 0px;">2</div>
               <h3 class="h5 mb-2">Comprehensive Diligence Integration</h3>
-              <p class="text-muted small">Full data room setup, financial modeling audits, lease analysis, and localized cap rate stress-testing.</p>
+              <p class="text-muted small">Full data room setup, financial modeling audits, lease analysis, and localized
+                cap rate stress-testing.</p>
             </div>
             <div class="position-relative">
-              <div class="position-absolute bg-primary text-white rounded-circle d-flex align-items-center justify-content-center" style="width: 32px; height: 32px; left: -37px; top: 0px;">3</div>
+              <div
+                class="position-absolute bg-primary text-white rounded-circle d-flex align-items-center justify-content-center"
+                style="width: 32px; height: 32px; left: -37px; top: 0px;">3</div>
               <h3 class="h5 mb-2">Underwriting & Closing Support</h3>
-              <p class="text-muted small">Final execution support including LOI, purchase agreement reviews, debt financing matching, and transaction close.</p>
+              <p class="text-muted small">Final execution support including LOI, purchase agreement reviews, debt
+                financing matching, and transaction close.</p>
             </div>
           </div>
         </div>
@@ -336,25 +387,31 @@
           <div class="accordion" id="accordionHome2FAQ">
             <div class="accordion-item border-0 mb-3 shadow-sm rounded-3 overflow-hidden">
               <h3 class="accordion-header" id="headingOne">
-                <button class="accordion-button bg-offset collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseOne" aria-expanded="false" aria-controls="collapseOne">
+                <button class="accordion-button bg-offset collapsed" type="button" data-bs-toggle="collapse"
+                  data-bs-target="#collapseOne" aria-expanded="false" aria-controls="collapseOne">
                   Who can request access to commercial deal rooms?
                 </button>
               </h3>
-              <div id="collapseOne" class="accordion-collapse collapse" aria-labelledby="headingOne" data-bs-parent="#accordionHome2FAQ">
+              <div id="collapseOne" class="accordion-collapse collapse" aria-labelledby="headingOne"
+                data-bs-parent="#accordionHome2FAQ">
                 <div class="accordion-body bg-offset">
-                  Access is restricted to qualified institutional buyers, family offices, and verified REIT representatives who complete our compliance onboarding process.
+                  Access is restricted to qualified institutional buyers, family offices, and verified REIT
+                  representatives who complete our compliance onboarding process.
                 </div>
               </div>
             </div>
             <div class="accordion-item border-0 mb-3 shadow-sm rounded-3 overflow-hidden">
               <h3 class="accordion-header" id="headingTwo">
-                <button class="accordion-button bg-offset collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseTwo" aria-expanded="false" aria-controls="collapseTwo">
+                <button class="accordion-button bg-offset collapsed" type="button" data-bs-toggle="collapse"
+                  data-bs-target="#collapseTwo" aria-expanded="false" aria-controls="collapseTwo">
                   What class of assets do you focus on?
                 </button>
               </h3>
-              <div id="collapseTwo" class="accordion-collapse collapse" aria-labelledby="headingTwo" data-bs-parent="#accordionHome2FAQ">
+              <div id="collapseTwo" class="accordion-collapse collapse" aria-labelledby="headingTwo"
+                data-bs-parent="#accordionHome2FAQ">
                 <div class="accordion-body bg-offset">
-                  We specialize in core commercial real estate assets, primarily focusing on Prime Logistics hubs, Grade-A Offices, and regional retail centers.
+                  We specialize in core commercial real estate assets, primarily focusing on Prime Logistics hubs,
+                  Grade-A Offices, and regional retail centers.
                 </div>
               </div>
             </div>

@@ -113,3 +113,37 @@ Contact Forms (Formspree/Netlify), Newsletters (Mailchimp/ConvertKit), Maps (Goo
 [ ] Accessibility & responsiveness verified. 
 [ ] Images optimized to WebP. 
 [ ] Licenses/Credits attributed.
+
+
+
+General UI Elements & Rules
+- The entire website must use only ONE font family.
+
+Typography Rules
+─────────────────────────────────────────────────────────────────────────
+Element Type          | Weight   | Size in rem || Rule                            
+─────────────────────────────────────────────────────────────
+H1 (page title)       | 580      | 3.5-to-5    || Max weight — never 600+
+H2 (section heading)  | 540      | 2-to-3.5    || Max weight — never 600+
+H3 (card heading)     | 520      | 1.5-to-2    || Max weight — never 600+
+H4 / H5 / H6          | 500      | 1.1-to-1.5  || Subheading level
+Paragraph / body text | 400–430  | 0.9-to-1.2  || Comfortable reading
+Subheading / lead text| 450–500  | 1.1-to-1.5  || Slightly heavier than body
+Button text           | 500–520  | 0.9-to-1.2  || Clear but not heavy
+Label / nav link      | 450–500  | 0.9-to-1.2  || UI legibility
+Caption / small text  | 400      | 0.75-to-1   || Lightest — supplementary
+Bold inline text      | 500      | 0.9-to-1.2  || Max weight for inline emphasis  
+
+
+ Size in px 
+────────────
+ 72-to-96   
+ 48-to-72   
+ 32-to-48   
+ 24-to-32   
+ 14-to-19   
+ 18-to-24   
+ 14-to-19   
+ 14-to-19   
+ 12-to-16   
+ 14-to-19   
