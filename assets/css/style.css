@@ -905,4 +905,25 @@ body, html {
   }
 }
 
+/* Home 1 Page: Deal Pipeline Button Responsive Adjustment in Mobile View */
+@media (max-width: 575.98px) {
+  #pipeline-register-btn {
+    padding: 0.5rem 1.25rem !important;
+    font-size: 0.85rem !important;
+    letter-spacing: 0.5px !important;
+  }
+}
+
+/* Home 2 Page: Arrange Hero Section Buttons One by One in 1024px View */
+@media (min-width: 992px) and (max-width: 1024px) {
+  .hero-btns-home2 {
+    flex-direction: column !important;
+    align-items: stretch !important;
+  }
+  .hero-btns-home2 .btn-custom {
+    width: 100% !important;
+    text-align: center !important;
+  }
+}
+
 
